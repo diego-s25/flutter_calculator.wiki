@@ -44,7 +44,7 @@ else if (buttonText == "=") {
       }
 
 ```
-3. Add a new Row with
+3. Add a new Row and Button with
 ```
 new Row(children: [
                 buildButton("*operand*"),
