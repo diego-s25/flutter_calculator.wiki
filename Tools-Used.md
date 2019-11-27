@@ -16,8 +16,8 @@ In turn, Flutter comes with a very handy CLI from which one can very easily run 
 
 Both VS Code and Flutter's CLI interact seamlessly and only add to just how quick and simple it is to develop cross-platform apps with Flutter from beginning to end.
 
-## Github
+## Github & best practices
 
-Given the small scale of Flutter Calculator, Github's version control system did not help much in keeping track of the application's components (since it wasn't necessary), but more so with its current state, progress, and pending 'to-dos'. Github's integration with VS Code helped a lot by providing means to use git version control through its UI, instead of through a terminal, resulting in a less error-prone, and more comprehensible way to work with version control. 
+Given the small scale of Flutter Calculator, Github's version control system did not help much in keeping track of the application's components (since it wasn't necessary), but more so with its current state, progress, and pending 'to-dos'. Github's integration with VS Code helped a lot by providing means to use git version control through its UI, instead of through a terminal, resulting in a less error-prone, and more comprehensible way to work with version control. Furthermore, iterative development allowed for fast and functional results, easier testing and debugging, and overall greater flexibility with the implementation method of Flutter Calculator.
 
 
